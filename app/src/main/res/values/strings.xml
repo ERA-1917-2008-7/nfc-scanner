@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NFC Сканер</string>
+
+    <string name="nfc_not_supported">NFC не поддерживается этим устройством</string>
+    <string name="nfc_disabled">NFC выключен — включите в настройках</string>
+    <string name="nfc_enabled">NFC включён, готов к сканированию</string>
+
+    <string name="waiting_for_tag">Поднесите метку или карту к задней панели телефона</string>
+    <string name="tag_read">Считано: %1$s</string>
+
+    <string name="history_title">История сканирований</string>
+    <string name="history_empty">Пока ничего не отсканировано</string>
+
+    <string name="emulation_mode">Эмуляция</string>
+    <string name="emulate_hint">NDEF-метки эмулируются полностью. Для карт доступа (ISO-DEP) доступен режим повтора захваченных APDU-команд — он подходит только для простых карт без динамической криптографии. MIFARE Classic и большинство защищённых пропусков/турникетных карт Android эмулировать не может — так устроена платформа (нет доступа к сырому UID и Crypto1).</string>
+
+    <string name="tag_detail_title">Информация о метке</string>
+    <string name="create_emulation_profile">Создать профиль эмуляции</string>
+    <string name="open_apdu_console">Открыть APDU-консоль</string>
+
+    <string name="field_uid">UID</string>
+    <string name="field_tech">Технологии</string>
+    <string name="field_historical_bytes">Historical bytes (ISO-DEP)</string>
+    <string name="field_hilayer">Hi-layer response</string>
+    <string name="field_mifare_type">Тип MIFARE</string>
+    <string name="field_ndef_type">Тип NDEF</string>
+    <string name="field_ndef_writable">Перезаписываемая</string>
+    <string name="field_memory_dump">Дамп памяти</string>
+    <string name="field_notes">Примечания</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+
+    <string name="new_profile">Новый профиль</string>
+    <string name="profile_name_hint">Название профиля</string>
+    <string name="type_text">Текст</string>
+    <string name="type_uri">Ссылка</string>
+    <string name="profile_content_hint">Текст или URL</string>
+    <string name="save">Сохранить</string>
+    <string name="activate">Активировать</string>
+    <string name="deactivate">Выключить</string>
+    <string name="delete">Удалить</string>
+    <string name="required_field">Обязательное поле</string>
+
+    <string name="apdu_console_title">APDU-консоль</string>
+    <string name="apdu_console_hint">Поднесите карту и держите её у телефона. Отправляйте команды в hex (например 00A4040007D2760000850101) и сохраняйте ответы в профиль эмуляции. Работает только для карт без динамической криптографии.</string>
+    <string name="apdu_command_hint">Команда в hex</string>
+    <string name="send">Отправить</string>
+    <string name="save_profile">Сохранить профиль</string>
+    <string name="card_connected">Карта подключена</string>
+    <string name="no_card_connected">Сначала поднесите карту</string>
+    <string name="invalid_hex">Неверный hex-формат</string>
+    <string name="connection_error">Ошибка подключения: %1$s</string>
+    <string name="transceive_error">Ошибка обмена: %1$s</string>
+
+    <string name="hce_service_description">Эмуляция NFC-метки</string>
+    <string name="hce_aid_group_ndef">Виртуальная NDEF-метка</string>
+</resources>
